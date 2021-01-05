@@ -14,7 +14,8 @@ The credentials of the app were secured in a environment variables file. Usually
 spent more time debugging than app actually working. Always the small typos that get you so I made a constants folder by defining the actions types and made them into strings so it was easier to debug.
 
 Background was taken from svgbackgrounds.com
-tutorial I followed: https://www.youtube.com/watch?v=ngc9gnGgUdA&t=2808s
+
+Tutorial I followed: https://www.youtube.com/watch?v=ngc9gnGgUdA&t=2808s
 
 Once you delete the post the loader will come up and you will have to create a new post. This delete function goes off the currentId if the ID matches the post will delete.
 
