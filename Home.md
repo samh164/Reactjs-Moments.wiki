@@ -21,3 +21,8 @@ Once you delete the post the loader will come up and you will have to create a n
 There is a handler function so if you create a post it will clear the form or if you update the post it will clear the form. Once cleared it will reset to an empty string as told in the code in form.js.
 
 The like and update actions are basically the same so LIKE is not mentioned as much in the code as it is included with the Update.
+
+For my backend i used Heroku and front end I used netlify to host the application.
+
+Heroku - https://momentsproj.herokuapp.com/posts
+Netlify - https://momentsproj.netlify.app/
